@@ -1,2 +1,3 @@
-# portafolio-de-arte
-Portafolio de arte e ilustración: comisiones con una estética natural en tonos café y verde.
+# Wild Studio
+
+Portafolio y comisiones de Plátano y Frogi, dos artistas independientes. Las galerías quedan reservadas para añadir sus ilustraciones originales.
